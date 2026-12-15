@@ -1,0 +1,5 @@
+quasi_identifiers,share_unique_k1,share_k_below_5
+zone + date,0.05144128868164476,0.1450402713013989
+zone + date + service,0.07488342518016108,0.20544722339974567
+zone + date + service + weight,0.2695633743111488,0.4260385756676558
+office + zone + date + weight + price,0.3989932174650275,0.5703793980500212
